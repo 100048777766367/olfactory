@@ -1,15 +1,32 @@
 {
-    "contract": "bodhi.olfactory.v1",
+    "contract": "bodhi.olfactory.v2",
+    "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "timestamp": 1798378152,
+    "epoch": 1,
+    "timestamp": 1798410165,
+    "cid": "5c36184f0c6cd9c6e328746866714bd0e3db2273e54561b4301d5d05c79fd7682bea66458bef2c5226cf7d9791bbf28697ec4739b70810d66825b4dc9fe9eb6f",
     "features": [
-        0.2728,
-        0.4245
+        0.3294,
+        0.4177
     ],
     "chemical_signature": [
-        0.9,
-        0.85,
-        0.95,
-        0.7
-    ]
+        0.7608,
+        0.465,
+        0.0,
+        0.4148
+    ],
+    "molecular_assay": {
+        "pubchem_cid": 1183,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1183",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/1183/PNG",
+        "title": "Vanillin",
+        "formula": "C8H8O3",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "molecular_weight": 152.15,
+        "xlogp": 1.2,
+        "tpsa": 46.5,
+        "structural_alerts": [],
+        "classification": "🌿 SWEET_FLORAL_AROMA",
+        "data_source": "pubchem_pug_rest_live"
+    }
 }
