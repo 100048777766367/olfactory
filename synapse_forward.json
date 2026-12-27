@@ -2,29 +2,29 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 1,
-    "timestamp": 1798410165,
-    "cid": "5c36184f0c6cd9c6e328746866714bd0e3db2273e54561b4301d5d05c79fd7682bea66458bef2c5226cf7d9791bbf28697ec4739b70810d66825b4dc9fe9eb6f",
+    "epoch": 2,
+    "timestamp": 1798410208,
+    "cid": "d2951359df27d83b9f2d34297894d33110a66e7e7bf78e50151c27ee97c97b81f37318656021d63a97a9f3cc7d27d1ee530b6b23abff8f6e5ec34c76c8b5c6e0",
     "features": [
-        0.3294,
-        0.4177
+        0.415,
+        0.348
     ],
     "chemical_signature": [
-        0.7608,
-        0.465,
+        0.6811,
         0.0,
-        0.4148
+        0.0,
+        0.476
     ],
     "molecular_assay": {
-        "pubchem_cid": 1183,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1183",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/1183/PNG",
-        "title": "Vanillin",
-        "formula": "C8H8O3",
-        "smiles": "COC1=C(C=CC(=C1)C=O)O",
-        "molecular_weight": 152.15,
-        "xlogp": 1.2,
-        "tpsa": 46.5,
+        "pubchem_cid": 440917,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/440917",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/440917/PNG",
+        "title": "(+)-Limonene",
+        "formula": "C10H16",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "molecular_weight": 136.23,
+        "xlogp": 3.4,
+        "tpsa": 0.0,
         "structural_alerts": [],
         "classification": "🌿 SWEET_FLORAL_AROMA",
         "data_source": "pubchem_pug_rest_live"
