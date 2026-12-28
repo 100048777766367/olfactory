@@ -1,9 +1,9 @@
 {
-    "generation_epoch": 3,
-    "last_timestamp": 1798440539,
-    "quantum_cid": "3da583b6e143a4d654a3420362a1df95b99d0d96f77d789d3b17cbd91cd16d25d6836594e2493b2de2d203e0927db57cd9112434485874e1c8b594e4fa5fa97e",
-    "last_compound_cid": 6549,
-    "last_compound_title": "Linalool",
+    "generation_epoch": 4,
+    "last_timestamp": 1798497330,
+    "quantum_cid": "16fa5f6f940b26af2db80e1120d9128897091ef21c5ff80978069ec5991498e824707cc0f7b3443c61eecb91af756015a99102600dd2360890414b1da5b54bd9",
+    "last_compound_cid": 31276,
+    "last_compound_title": "Isoamyl Acetate",
     "classification": "🌿 SWEET_FLORAL_AROMA",
     "status": "olfactory_v2_active"
 }
