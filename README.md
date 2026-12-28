@@ -1,21 +1,21 @@
 # 👃 BODHI OLFACTORY v2.0 — CẢM BIẾN PHÂN TỬ HÓA HỌC THỰC (PUBCHEM)
 
-> **Kỷ nguyên:** #2 | **Cập nhật:** `2026-12-27 22:23 UTC` | **Phân loại:** **🌿 SWEET_FLORAL_AROMA**
-> **Chứng chỉ CID:** `d2951359df27d83b9f2d3429...`
+> **Kỷ nguyên:** #3 | **Cập nhật:** `2026-12-28 06:48 UTC` | **Phân loại:** **🌿 SWEET_FLORAL_AROMA**
+> **Chứng chỉ CID:** `3da583b6e143a4d654a34203...`
 
 ## 🧪 Kết Quả Phân Tích Phân Tử Gần Nhất
 
 | Thuộc Tính Hóa Học | Giá Trị Thực (PubChem) |
 | :--- | :--- |
-| **Hợp chất** | **[(+)-Limonene](https://pubchem.ncbi.nlm.nih.gov/compound/440917)** (`CID 440917`) |
-| **Công thức & SMILES** | `C10H16` · `CC1=CCC(CC1)C(=C)C` |
-| **Khối lượng phân tử (MW)** | `136.23 g/mol` |
-| **Độ phân cực (TPSA) / XLogP** | `0.0 Å²` / `3.4` |
-| **Vector 4D `[Size, Polarity, Pungent, Volatility]`** | `[0.6811, 0.0, 0.0, 0.476]` |
+| **Hợp chất** | **[Linalool](https://pubchem.ncbi.nlm.nih.gov/compound/6549)** (`CID 6549`) |
+| **Công thức & SMILES** | `C10H18O` · `CC(=CCCC(C)(C=C)O)C` |
+| **Khối lượng phân tử (MW)** | `154.25 g/mol` |
+| **Độ phân cực (TPSA) / XLogP** | `20.2 Å²` / `2.7` |
+| **Vector 4D `[Size, Polarity, Pungent, Volatility]`** | `[0.7712, 0.202, 0.0, 0.4067]` |
 | **Nhóm chức hóa học** | 🟢 Hương thơm thảo mộc dịu |
-| **Xung Thụ Thể `[o_nutrient, o_toxin]`** | `[0.415, 0.348]` |
+| **Xung Thụ Thể `[o_nutrient, o_toxin]`** | `[0.3684, 0.3744]` |
 
-![2D Structure of (+)-Limonene](https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/440917/PNG)
+![2D Structure of Linalool](https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6549/PNG)
 
 ---
 *Dữ liệu lý hóa truy xuất từ [PubChem PUG REST](https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines); quy ước đặc trưng phân tử theo chuẩn RDKit (BSD 3-Clause).*

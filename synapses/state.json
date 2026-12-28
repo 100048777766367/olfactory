@@ -1,9 +1,9 @@
 {
-    "generation_epoch": 2,
-    "last_timestamp": 1798410208,
-    "quantum_cid": "d2951359df27d83b9f2d34297894d33110a66e7e7bf78e50151c27ee97c97b81f37318656021d63a97a9f3cc7d27d1ee530b6b23abff8f6e5ec34c76c8b5c6e0",
-    "last_compound_cid": 440917,
-    "last_compound_title": "(+)-Limonene",
+    "generation_epoch": 3,
+    "last_timestamp": 1798440539,
+    "quantum_cid": "3da583b6e143a4d654a3420362a1df95b99d0d96f77d789d3b17cbd91cd16d25d6836594e2493b2de2d203e0927db57cd9112434485874e1c8b594e4fa5fa97e",
+    "last_compound_cid": 6549,
+    "last_compound_title": "Linalool",
     "classification": "🌿 SWEET_FLORAL_AROMA",
     "status": "olfactory_v2_active"
 }
