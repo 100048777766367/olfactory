@@ -1,9 +1,9 @@
 {
-    "generation_epoch": 4,
-    "last_timestamp": 1798497330,
-    "quantum_cid": "16fa5f6f940b26af2db80e1120d9128897091ef21c5ff80978069ec5991498e824707cc0f7b3443c61eecb91af756015a99102600dd2360890414b1da5b54bd9",
-    "last_compound_cid": 31276,
-    "last_compound_title": "Isoamyl Acetate",
+    "generation_epoch": 5,
+    "last_timestamp": 1798528633,
+    "quantum_cid": "4376fe8a97105928916e5051e04bb8c985c05ec7eb9c7b960ef2f393038edc8b11533b1702569fd534c98958a2ad1a6fc6b76c6e74463d13c65a3c242f243ed2",
+    "last_compound_cid": 16666,
+    "last_compound_title": "(-)-Menthol",
     "classification": "🌿 SWEET_FLORAL_AROMA",
     "status": "olfactory_v2_active"
 }
