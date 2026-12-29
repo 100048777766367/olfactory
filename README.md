@@ -1,21 +1,21 @@
 # 👃 BODHI OLFACTORY v2.0 — CẢM BIẾN PHÂN TỬ HÓA HỌC THỰC (PUBCHEM)
 
-> **Kỷ nguyên:** #5 | **Cập nhật:** `2026-12-29 07:17 UTC` | **Phân loại:** **🌿 SWEET_FLORAL_AROMA**
-> **Chứng chỉ CID:** `4376fe8a97105928916e5051...`
+> **Kỷ nguyên:** #6 | **Cập nhật:** `2026-12-29 20:03 UTC` | **Phân loại:** **🌶️ PUNGENT_SPICE_SULFUR**
+> **Chứng chỉ CID:** `4cde491679228d133f651ccf...`
 
 ## 🧪 Kết Quả Phân Tích Phân Tử Gần Nhất
 
 | Thuộc Tính Hóa Học | Giá Trị Thực (PubChem) |
 | :--- | :--- |
-| **Hợp chất** | **[(-)-Menthol](https://pubchem.ncbi.nlm.nih.gov/compound/16666)** (`CID 16666`) |
-| **Công thức & SMILES** | `C10H20O` · `CC1CCC(C(C1)O)C(C)C` |
-| **Khối lượng phân tử (MW)** | `156.26 g/mol` |
-| **Độ phân cực (TPSA) / XLogP** | `20.2 Å²` / `3.0` |
-| **Vector 4D `[Size, Polarity, Pungent, Volatility]`** | `[0.7813, 0.202, 0.0, 0.399]` |
-| **Nhóm chức hóa học** | 🟢 Hương thơm thảo mộc dịu |
-| **Xung Thụ Thể `[o_nutrient, o_toxin]`** | `[0.3669, 0.3738]` |
+| **Hợp chất** | **[Eugenol](https://pubchem.ncbi.nlm.nih.gov/compound/3314)** (`CID 3314`) |
+| **Công thức & SMILES** | `C10H12O2` · `COC1=C(C=CC(=C1)CC=C)O` |
+| **Khối lượng phân tử (MW)** | `164.2 g/mol` |
+| **Độ phân cực (TPSA) / XLogP** | `29.5 Å²` / `2.0` |
+| **Vector 4D `[Size, Polarity, Pungent, Volatility]`** | `[0.821, 0.295, 0.35, 0.3685]` |
+| **Nhóm chức hóa học** | `ALLYL_PHENOL_SPICE_MOTIF` |
+| **Xung Thụ Thể `[o_nutrient, o_toxin]`** | `[0.1559, 0.76]` |
 
-![2D Structure of (-)-Menthol](https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16666/PNG)
+![2D Structure of Eugenol](https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3314/PNG)
 
 ---
 *Dữ liệu lý hóa truy xuất từ [PubChem PUG REST](https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines); quy ước đặc trưng phân tử theo chuẩn RDKit (BSD 3-Clause).*

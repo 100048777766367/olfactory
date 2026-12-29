@@ -1,9 +1,9 @@
 {
-    "generation_epoch": 5,
-    "last_timestamp": 1798528633,
-    "quantum_cid": "4376fe8a97105928916e5051e04bb8c985c05ec7eb9c7b960ef2f393038edc8b11533b1702569fd534c98958a2ad1a6fc6b76c6e74463d13c65a3c242f243ed2",
-    "last_compound_cid": 16666,
-    "last_compound_title": "(-)-Menthol",
-    "classification": "🌿 SWEET_FLORAL_AROMA",
+    "generation_epoch": 6,
+    "last_timestamp": 1798574590,
+    "quantum_cid": "4cde491679228d133f651ccf441751e6703e95f842740521254e70f3b899e8e9b6f580f2945ec90b934f4caa57f088c054ee1a958675b769cb5391fd0e75ab55",
+    "last_compound_cid": 3314,
+    "last_compound_title": "Eugenol",
+    "classification": "🌶️ PUNGENT_SPICE_SULFUR",
     "status": "olfactory_v2_active"
 }
