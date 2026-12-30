@@ -1,9 +1,9 @@
 {
-    "generation_epoch": 6,
-    "last_timestamp": 1798574590,
-    "quantum_cid": "4cde491679228d133f651ccf441751e6703e95f842740521254e70f3b899e8e9b6f580f2945ec90b934f4caa57f088c054ee1a958675b769cb5391fd0e75ab55",
-    "last_compound_cid": 3314,
-    "last_compound_title": "Eugenol",
+    "generation_epoch": 7,
+    "last_timestamp": 1798612880,
+    "quantum_cid": "9a212a2d246112a3cbc77b6ed555f50515e4aa4707bea7f5b3ee805cb3037fabc40d7f08c9adb07e4a10dad3b19e90f112124d9866ef61f470d36a78d7eaeb4c",
+    "last_compound_cid": 637511,
+    "last_compound_title": "Cinnamaldehyde",
     "classification": "🌶️ PUNGENT_SPICE_SULFUR",
     "status": "olfactory_v2_active"
 }
