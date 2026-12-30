@@ -1,9 +1,9 @@
 {
-    "generation_epoch": 7,
-    "last_timestamp": 1798612880,
-    "quantum_cid": "9a212a2d246112a3cbc77b6ed555f50515e4aa4707bea7f5b3ee805cb3037fabc40d7f08c9adb07e4a10dad3b19e90f112124d9866ef61f470d36a78d7eaeb4c",
-    "last_compound_cid": 637511,
-    "last_compound_title": "Cinnamaldehyde",
+    "generation_epoch": 8,
+    "last_timestamp": 1798659558,
+    "quantum_cid": "f7cfb618e3d1202f449c73e1fc982bcb649f4a1be7f79757cd1f5056c7423a389d119d25b2f5688a8c40072f8c57083d59483f1b39bfffacf63af7ac0fbf1740",
+    "last_compound_cid": 16590,
+    "last_compound_title": "Diallyl Disulfide",
     "classification": "🌶️ PUNGENT_SPICE_SULFUR",
     "status": "olfactory_v2_active"
 }
